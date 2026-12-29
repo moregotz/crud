@@ -1,5 +1,5 @@
 {
-  "name": "portfolio",
+  "name": "crud",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -8,16 +8,19 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint .",
-    "deploy": "npm run build && gh-pages -d dist"
+    "deploy": "npm run build && gh-pages -d dist",
+    "start": "node server.cjs"
   },
   "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@eslint/js": "^9.13.0",
-    "@types/react": "^18.3.12",
-    "@types/react-dom": "^18.3.1",
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
     "@vitejs/plugin-react": "^4.3.3",
     "eslint": "^9.13.0",
     "eslint-plugin-react": "^7.37.2",
@@ -25,6 +28,7 @@
     "eslint-plugin-react-refresh": "^0.4.14",
     "gh-pages": "^6.2.0",
     "globals": "^15.11.0",
+    "typescript": "^7.1.2",
     "vite": "^5.4.10"
   }
 }
